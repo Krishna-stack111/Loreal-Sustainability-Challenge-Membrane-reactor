@@ -25,11 +25,8 @@ Batch reaction and separation in cosmetic manufacturing is equilibrium-limited a
 Kinetic parameters and energy, solvent and water coefficients are illustrative, and the 400 h time series is synthetic. The next step is validation against real plant data (Phase 0 baseline in the poster's pilot plan).
 
 ## Run it
-```bash
-## How to run
 
-### Google Colab (easiest, for beginners)
-Open https://colab.research.google.com, create a new notebook, paste this into one cell and press the play button:
+### Google Colab
 
 ```python
 !git clone https://github.com/Krishna-stack111/Loreal-Sustainability-Challenge-Membrane-reactor.git
@@ -38,7 +35,7 @@ Open https://colab.research.google.com, create a new notebook, paste this into o
 !python membrane_reactor_ml.py
 ```
 
-### On your own computer (terminal)
+### Terminal
 
 ```bash
 git clone https://github.com/Krishna-stack111/Loreal-Sustainability-Challenge-Membrane-reactor.git
@@ -46,5 +43,5 @@ cd Loreal-Sustainability-Challenge-Membrane-reactor
 pip install -r requirements.txt
 python membrane_reactor_ml.py
 ```
-```
+
 Outputs: `dashboard.png`, `results.json`, `continuous_run_data.csv`.
