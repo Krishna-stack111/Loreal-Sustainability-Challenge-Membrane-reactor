@@ -26,9 +26,25 @@ Kinetic parameters and energy, solvent and water coefficients are illustrative, 
 
 ## Run it
 ```bash
+## How to run
+
+### Google Colab (easiest, for beginners)
+Open https://colab.research.google.com, create a new notebook, paste this into one cell and press the play button:
+
+```python
+!git clone https://github.com/Krishna-stack111/Loreal-Sustainability-Challenge-Membrane-reactor.git
+%cd Loreal-Sustainability-Challenge-Membrane-reactor
+!pip install -q -r requirements.txt
+!python membrane_reactor_ml.py
+```
+
+### On your own computer (terminal)
+
+```bash
 git clone https://github.com/Krishna-stack111/Loreal-Sustainability-Challenge-Membrane-reactor.git
 cd Loreal-Sustainability-Challenge-Membrane-reactor
 pip install -r requirements.txt
 python membrane_reactor_ml.py
+```
 ```
 Outputs: `dashboard.png`, `results.json`, `continuous_run_data.csv`.
