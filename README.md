@@ -26,6 +26,8 @@ Kinetic parameters and energy, solvent and water coefficients are illustrative, 
 
 ## Run it
 ```bash
+git clone https://github.com/Krishna-stack111/Loreal-Sustainability-Challenge-Membrane-reactor.git
+cd Loreal-Sustainability-Challenge-Membrane-reactor
 pip install -r requirements.txt
 python membrane_reactor_ml.py
 ```
