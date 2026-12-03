@@ -19,7 +19,7 @@ Batch reaction and separation in cosmetic manufacturing is equilibrium-limited a
 ## Results (simulated, per kg product vs batch at equal conditions)
 | Energy | Solvent | Water |
 |---|---|---|
-| -42.6% | -72.4% | -69.3% |
+| 42.6% | 72.4% | 69.3% |
 
 ## Assumptions and limits
 Kinetic parameters and energy, solvent and water coefficients are illustrative, and the 400 h time series is synthetic. The next step is validation against real plant data (Phase 0 baseline in the poster's pilot plan).
